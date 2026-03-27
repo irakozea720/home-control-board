@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Home Dashboard</title>
+  <link rel="stylesheet" href="css.css">
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <nav class="sidebar">
+    <h2>SmartHome</h2>
+    <ul>
+      <li class="active">Dashboard</li>
+      <li><a href="ss.html">Room</a></li>
+      <li><a href="Setting.html">⚙Setting</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Content -->
+  <div class="main">
+
+    <!-- Top Bar -->
+    <header class="topbar">
+      <h1>Dashboard</h1>
+      <div class="profile">🚻 User</div>
+    </header>
+
+    <!-- Energy Section -->
+    <section class="energy">
+      <div class="energy-card">
+        <h3>Daily Usage</h3>
+        <p>5.4 kWh</p>
+      </div>
+      <div class="energy-card">
+        <h3>Monthly Usage</h3>
+        <p>120 kWh</p>
+      </div>
+    </section>
+
+    <!-- Living Room -->
+    <section>
+      <h2>Living Room</h2>
+      <div class="cards">
+
+        <div class="card">
+          <h3>💡Light</h3>
+          <p>Status: ON</p>
+          <label class="switch">
+            <input type="checkbox" checked>
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <div class="card">
+          <h3>🌀Fan</h3>
+          <p>Status: OFF</p>
+          <label class="switch">
+            <input type="checkbox">
+            <span class="slider"></span>
+          </label>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Bedroom -->
+    <section>
+      <h2>Bedroom</h2>
+      <div class="cards">
+
+        <div class="card">
+          <h3>AC</h3>
+          <p>Status: ON (24°C)</p>
+          <label class="switch">
+            <input type="checkbox" checked>
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <div class="card">
+          <h3>📺TV</h3>
+          <p>Status: OFF</p>
+          <label class="switch">
+            <input type="checkbox">
+            <span class="slider"></span>
+          </label>
+        </div>
+
+      </div>
+    </section>
+
+  </div>
+
+</body>
+</html>
